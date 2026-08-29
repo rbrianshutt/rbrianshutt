@@ -3,6 +3,10 @@
 
 ![](https://github.com/rbrianshutt/rbrianshutt/blob/main/cybersecurity-grid.jpg)
 
+<h2>Networking Projects:</h2>
+
+- [VLAN's on Fortigate and Cisco Switch](https://github.com/rbrianshutt/vlan_on_fortigate_and_cisco_switch/blob/main/README.md) 
+
 <h2>Cybersecurity Projects:</h2>
 
 - [Azure Honeypot & SIEM: Real-Time Cyber Attack Detection](https://github.com/rbrianshutt/azure_honeypot_live_cyber_attack) 
