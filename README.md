@@ -5,7 +5,7 @@
 
 <h2>Networking Projects:</h2>
 
-- [VLAN's on Fortigate and Cisco Switches](https://github.com/rbrianshutt/vlan_on_fortigate_and_cisco_switch/blob/main/README.md) 
+- [VLAN's on Fortigate Firewall and Cisco Switches](https://github.com/rbrianshutt/vlan_on_fortigate_and_cisco_switch/blob/main/README.md) 
 
 <h2>Cybersecurity Projects:</h2>
 
