@@ -18,7 +18,7 @@
 
 <h2>Certifications</h2>
 
-- [CCNA (currently pursuing]()
+- [CCNA (currently pursuing)]()
 - [CompTIA Network + CE]()
 - [CompTIA Security + CE](https://github.com/rbrianshutt/rbrianshutt/blob/main/CompTIA%20Security%2B%20ce%20certificate.pdf)
 - [Fortinet Fortigate 7.6 Operator (NSE 3)]()
