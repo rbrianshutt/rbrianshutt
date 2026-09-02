@@ -5,7 +5,6 @@
 Welcome to my IT portfolio. This GitHub repository showcases hands-on projects and labs that demonstrate my experience and continued development in IT support, networking, cybersecurity, and systems administration.
 
 The projects included here are designed to demonstrate practical, real-world skills through network configuration, troubleshooting, security analysis, infrastructure deployment, and technical documentation. Many of these projects are built in lab environments using tools and technologies commonly found in professional IT environments.
-
 <br />
 
 <h2>Networking & Infrastructure</h2>
