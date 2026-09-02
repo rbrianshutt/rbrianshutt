@@ -18,13 +18,14 @@
 
 <h2>Certifications</h2>
 
+- [CCNA (currently pursuing]()
+- [CompTIA Network + CE]()
 - [CompTIA Security + CE](https://github.com/rbrianshutt/rbrianshutt/blob/main/CompTIA%20Security%2B%20ce%20certificate.pdf)
-- [Google Cybersecurity Professional Certificate](https://github.com/rbrianshutt/rbrianshutt/blob/main/GoogleCybersecurityCertificate_Badge20241012-7-ff24xl.pdf)
-- [TryHackMe SOC Level 1 Certificate](https://github.com/rbrianshutt/rbrianshutt/blob/main/THM%20SOC%20Level%201.pdf)
+- [Fortinet Fortigate 7.6 Operator (NSE 3)]()
+- [Fortinet Certified Associate Cybersecurity]()
 - [Google IT Support Professional Certificate](https://github.com/rbrianshutt/rbrianshutt/blob/main/Google%20IT%20Support%20Professional%20Certificate.pdf)
+- [Google Cybersecurity Professional Certificate](https://github.com/rbrianshutt/rbrianshutt/blob/main/GoogleCybersecurityCertificate_Badge20241012-7-ff24xl.pdf)
 - [CourseCareers Information Technology Certificate](https://github.com/rbrianshutt/rbrianshutt/blob/main/CourseCareersCertificate%20.jpeg)
-- [CompTIA IT Fundamentals (ITF+)](https://github.com/rbrianshutt/rbrianshutt/blob/main/CompTIA%20IT%20Fundamentals%20(ITF%2B)%20Certification%20certificate.pdf)
-- [Certified Scrum Master, Scrum Alliance](https://github.com/rbrianshutt/rbrianshutt/blob/main/Richard%20Brian%20Shutt-ScrumAlliance_CSM_Certificate.pdf)
 
 <h2>Check out my Professional Profile with common interview questions answered</h2>
 
