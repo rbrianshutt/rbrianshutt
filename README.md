@@ -1,7 +1,8 @@
 <h1>Richard "Brian" Shutt </h1> <br/>
 
-
 ![](https://github.com/rbrianshutt/rbrianshutt/blob/main/cybersecurity-grid.jpg)
+
+
 
 <h2>Networking & Infrastructure</h2>
 
