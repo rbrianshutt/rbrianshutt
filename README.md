@@ -3,22 +3,18 @@
 
 ![](https://github.com/rbrianshutt/rbrianshutt/blob/main/cybersecurity-grid.jpg)
 
-<h2>Networking Projects:</h2>
+<h2>Networking & Infrastructure</h2>
 
-- [VLAN's on Fortigate Firewall and Cisco Switches](https://github.com/rbrianshutt/vlan_on_fortigate_and_cisco_switch/blob/main/README.md) 
+- [VLANs with Fortigate Firewall and Cisco Switches](https://github.com/rbrianshutt/vlan_on_fortigate_and_cisco_switch/blob/main/README.md)
+- [Active Directory](https://github.com/rbrianshutt/active_directory/blob/main/README.md) 
+- [Observing Network Traffic Utilizing Wireshark and the Command Line](https://github.com/rbrianshutt/network_activities_azure_vm/blob/main/README.md)
+- [DNS Records and Caching](https://github.com/rbrianshutt/dns/blob/main/README.md)
+- [Network File Shares and Permissions](https://github.com/rbrianshutt/network_file_shares_and_permissions/blob/main/README.md)
 
-<h2>Cybersecurity Projects:</h2>
+<h2>Cybersecurity</h2>
 
 - [Azure Honeypot & SIEM: Real-Time Cyber Attack Detection](https://github.com/rbrianshutt/azure_honeypot_live_cyber_attack) 
 - [Vulnerability Management with Nessus](https://github.com/rbrianshutt/nessus)
-
-<h2>Information Technology Projects:</h2>
-
-- [Active Directory](https://github.com/rbrianshutt/active_directory/blob/main/README.md) 
-- [Observing Network Traffic Utilizing Wireshark and the Command Line](https://github.com/rbrianshutt/network_activities_azure_vm/blob/main/README.md)
-- [osTicket - Help Desk Ticketing System](https://github.com/rbrianshutt/osticket/blob/main/README.md)
-- [DNS Records and Caching](https://github.com/rbrianshutt/dns/blob/main/README.md)
-- [Network File Shares and Permissions](https://github.com/rbrianshutt/network_file_shares_and_permissions/blob/main/README.md)
 
 <h2>Certifications</h2>
 
