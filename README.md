@@ -9,6 +9,7 @@ The projects included here are designed to demonstrate practical, real-world ski
 
 <h2>Networking & Infrastructure</h2>
 
+- [Enterprise Campus Network - (Cisco Packet Tracer)](https://github.com/rbrianshutt/enterprise_campus_network_cisco/blob/main/README.md)
 - [VLANs with Fortigate Firewall and Cisco Switches](https://github.com/rbrianshutt/vlan_on_fortigate_and_cisco_switch/blob/main/README.md)
 - [Active Directory](https://github.com/rbrianshutt/active_directory/blob/main/README.md) 
 - [Observing Network Traffic Utilizing Wireshark and the Command Line](https://github.com/rbrianshutt/network_activities_azure_vm/blob/main/README.md)
